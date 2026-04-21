@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "allowSyntheticDefaultImports": true,
+    "jsx": "preserve",
+    "strict": true,
+    "outDir": "./out",
+    "paths": {
+      "@/*": ["./src/renderer/*"]
+    },
+    "types": ["node"]
+  },
+  "include": ["src/renderer/**/*", "src/renderer/**/*.vue"]
+}
